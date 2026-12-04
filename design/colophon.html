@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="stylesheet" href="textures.css">
+<style>
+  .c { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .emb { margin-top: 300px; width: 200px; height: 200px; color: #c9a25e; }
+  h1 { margin-top: 70px; font-size: 168px; font-weight: 900; letter-spacing: 30px; padding-left: 30px; color: #3b4255; }
+  .en { margin-top: 26px; font-size: 40px; letter-spacing: 20px; padding-left: 20px; color: #9b8a64; font-style: italic; }
+  .rule { margin: 60px 0 70px; }
+  .box {
+    position: relative; width: 980px; padding: 56px 60px 60px;
+    border: 3px solid #c9a25e; border-radius: 20px;
+    background: rgba(255, 255, 255, .45);
+    box-shadow: inset 0 0 0 10px rgba(201, 162, 94, .12);
+  }
+  .box .tag {
+    position: absolute; left: 50%; top: -30px; transform: translateX(-50%);
+    padding: 8px 40px; border-radius: 999px; background: #3b4255; color: #f6e7c4;
+    font-size: 30px; letter-spacing: 10px; white-space: nowrap;
+  }
+  .box p { font-size: 40px; line-height: 1.75; letter-spacing: 3px; color: #3b4255; }
+  .box .note { margin-top: 22px; font-size: 30px; color: #8b8f9b; }
+  .thanks { margin-top: 90px; font-size: 42px; letter-spacing: 14px; padding-left: 14px; color: #5a6684; }
+  .bettergi-mark {
+    display: flex; align-items: center; gap: 12px; margin-top: 48px;
+    color: #5a6684; font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: 2px;
+  }
+</style></head>
+<body>
+<div class="tex paper c" data-frame="70">
+  <svg class="emb"><use href="#emblem"/></svg>
+  <h1>未完待续</h1>
+  <div class="en">To be continued…</div>
+  <div class="rule"><svg><use href="#star4"/></svg></div>
+  <div class="box">
+    <div class="tag">官方来源</div>
+    <p>本书的官方来源为米哈游<br>「原神提瓦特纪念站」</p>
+    <p class="note">本站为第三方展示，非官方页面</p>
+  </div>
+  <div class="thanks">感谢翻阅，旅行者</div>
+  <!-- BetterGI icon source: https://www.bettergi.com/ -->
+  <div class="bettergi-mark">
+    <img src="img/bettergi.png" width="56" height="56" alt="">
+    <span>BetterGI</span>
+  </div>
+</div>
+<script src="defs.js"></script>
+</body></html>

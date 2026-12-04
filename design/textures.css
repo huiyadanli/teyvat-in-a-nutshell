@@ -1,0 +1,54 @@
+/* Shared styles for the book textures (rendered to images by scripts/render-textures.mjs).
+   Every page is exactly 1384 × 1957 px — the size of one PDF page. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1384px; height: 1957px; overflow: hidden; background: #000; }
+body { font-family: "Noto Serif CJK SC", "Noto Serif SC", "Source Han Serif SC", serif; }
+.tex { position: relative; width: 1384px; height: 1957px; overflow: hidden; }
+svg.defs { position: absolute; width: 0; height: 0; }
+
+/* gold frame */
+.frame { position: absolute; inset: 0; width: 100%; height: 100%; }
+.frame .line { fill: none; stroke: url(#gold); }
+.corner { position: absolute; width: 230px; height: 230px; }
+.corner.tl { left: 22px; top: 22px; }
+.corner.tr { right: 22px; top: 22px; transform: scaleX(-1); }
+.corner.bl { left: 22px; bottom: 22px; transform: scaleY(-1); }
+.corner.br { right: 22px; bottom: 22px; transform: scale(-1, -1); }
+
+/* logo-style title: white stroke + gold gradient fill + blue glow */
+.logo { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; line-height: 1; }
+.logo .ln { position: relative; display: block; }
+.logo .ln span { display: block; }
+.logo .ln .stroke {
+  position: absolute; inset: 0;
+  color: #fff;
+  -webkit-text-stroke: var(--sw, 22px) #fffdf6;
+  filter: drop-shadow(0 0 18px rgba(70, 130, 230, .55)) drop-shadow(0 8px 10px rgba(30, 50, 110, .45));
+}
+.logo .ln .stroke2 {
+  position: absolute; inset: 0;
+  color: transparent;
+  -webkit-text-stroke: calc(var(--sw, 22px) * .42) #c99a4c;
+}
+.logo .ln .fill {
+  position: relative;
+  background: linear-gradient(180deg, #fffef7 0%, #fff3cf 30%, #f1cf86 58%, #c89242 82%, #e9c77f 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+.sparkle { position: absolute; color: #fff; filter: drop-shadow(0 0 10px rgba(255, 255, 255, .9)) drop-shadow(0 0 24px rgba(160, 200, 255, .9)); }
+
+/* paper */
+.paper {
+  background-color: #f5efe3;
+  background-image:
+    radial-gradient(80% 60% at 50% 42%, rgba(255, 255, 255, .75), rgba(255, 255, 255, 0) 70%),
+    radial-gradient(140% 100% at 50% 50%, rgba(0, 0, 0, 0) 60%, rgba(120, 100, 60, .14)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .36 0 0 0 0 .24 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E");
+  color: #3b4255;
+}
+.slate { color: #3b4255; }
+.rule { display: flex; align-items: center; justify-content: center; gap: 22px; color: #c9a25e; }
+.rule::before, .rule::after { content: ""; width: 200px; height: 2px; background: linear-gradient(90deg, rgba(201, 162, 94, 0), #c9a25e); }
+.rule::after { transform: scaleX(-1); }
+.rule svg { width: 30px; height: 30px; }
